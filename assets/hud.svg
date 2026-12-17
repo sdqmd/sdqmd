@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="249" viewBox="0 0 900 249" role="img" aria-label="Profile and research focus">
+<title>Profile and research focus</title>
+<defs>
+<pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity="0.22"/></pattern>
+<radialGradient id="glow" cx="50%" cy="50%" r="75%"><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.45"/></radialGradient>
+</defs>
+<style>
+text{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;}
+.cur{animation:blink 1s steps(1) infinite}
+.grow,.type{transform-box:fill-box;transform-origin:left center}
+.grow{animation:grow 1.2s ease-out backwards}
+.type{animation:grow 2.4s steps(35) backwards}
+@keyframes blink{50%{opacity:0}}
+@keyframes grow{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion: reduce){.cur,.grow,.type{animation:none}}
+</style>
+<rect width="900" height="249" rx="10" fill="#120c02"/>
+
+<text x="36" y="42" font-size="15" fill="#FFC940" letter-spacing="2">PROFILE</text>
+<text x="486" y="42" font-size="15" fill="#FFC940" letter-spacing="2">RESEARCH FOCUS</text>
+<line x1="450" y1="28" x2="450" y2="221" stroke="#5a4000"/>
+<text x="36" y="78" font-size="15" fill="#9a6a00">name</text><text x="116" y="78" font-size="15" fill="#ffe9b8">Ahmad Musaddiq Mohammad</text><text x="36" y="105" font-size="15" fill="#9a6a00">focus</text><text x="116" y="105" font-size="15" fill="#ffe9b8">Risk Management,</text><text x="36" y="132" font-size="15" fill="#9a6a00"></text><text x="116" y="132" font-size="15" fill="#ffe9b8">Vulnerability Research</text><text x="36" y="159" font-size="15" fill="#9a6a00">certs</text><text x="116" y="159" font-size="15" fill="#ffe9b8">CISSP, CRISC</text><text x="486" y="78" font-size="15" fill="#FFC940">▸</text><text x="508" y="78" font-size="15" fill="#ffe9b8">Flight and space software security</text><text x="486" y="105" font-size="15" fill="#FFC940">▸</text><text x="508" y="105" font-size="15" fill="#ffe9b8">AI / LLM agent security</text><text x="486" y="132" font-size="15" fill="#FFC940">▸</text><text x="508" y="132" font-size="15" fill="#ffe9b8">Browser security (Mozilla Firefox)</text><text x="486" y="159" font-size="15" fill="#FFC940">▸</text><text x="508" y="159" font-size="15" fill="#ffe9b8">Memory safety in open-source C/C++</text><text x="486" y="186" font-size="15" fill="#FFC940">▸</text><text x="508" y="186" font-size="15" fill="#ffe9b8">Firmware and embedded systems</text>
+<text x="486" y="213" font-size="13" fill="#9a6a00">Last updated: December 2026</text>
+
+<rect width="900" height="249" rx="10" fill="url(#scan)"/>
+<rect width="900" height="249" rx="10" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="899" height="248" rx="10" fill="none" stroke="#5a4000"/>
+</svg>

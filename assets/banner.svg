@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="214" viewBox="0 0 900 214" role="img" aria-label="sdqmd — Ahmad Musaddiq Mohammad, independent vulnerability research">
+<title>sdqmd — Ahmad Musaddiq Mohammad, independent vulnerability research</title>
+<defs>
+<pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity="0.22"/></pattern>
+<radialGradient id="glow" cx="50%" cy="50%" r="75%"><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.45"/></radialGradient>
+</defs>
+<style>
+text{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;}
+.cur{animation:blink 1s steps(1) infinite}
+.grow,.type{transform-box:fill-box;transform-origin:left center}
+.grow{animation:grow 1.2s ease-out backwards}
+.type{animation:grow 2.4s steps(35) backwards}
+@keyframes blink{50%{opacity:0}}
+@keyframes grow{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion: reduce){.cur,.grow,.type{animation:none}}
+</style>
+<rect width="900" height="214" rx="10" fill="#120c02"/>
+<style>
+.ca,.cb{transform-box:fill-box;transform-origin:left center}
+.ca{animation:ca 12s infinite} .cb{animation:cb 12s infinite} .mv{animation:mv 12s infinite}
+@keyframes ca{0%{transform:scaleX(0);animation-timing-function:steps(27,end)}12%{transform:scaleX(1)}42%{transform:scaleX(1);animation-timing-function:steps(27,end)}48%,100%{transform:scaleX(0)}}
+@keyframes cb{0%,50%{transform:scaleX(0);animation-timing-function:steps(34,end)}64%{transform:scaleX(1)}92%{transform:scaleX(1);animation-timing-function:steps(34,end)}98%,100%{transform:scaleX(0)}}
+@keyframes mv{0%{transform:translateX(-348.2px);animation-timing-function:steps(27,end)}12%{transform:translateX(-71.7px)}42%{transform:translateX(-71.7px);animation-timing-function:steps(27,end)}48%{transform:translateX(-348.2px)}50%{transform:translateX(-348.2px);animation-timing-function:steps(34,end)}64%{transform:translateX(0)}92%{transform:translateX(0);animation-timing-function:steps(34,end)}98%,100%{transform:translateX(-348.2px)}}
+@media (prefers-reduced-motion: reduce){.ca,.cb,.mv{animation:none} .ta{visibility:hidden}}
+</style>
+<rect x="145.5" y="34.0" width="15.0" height="7.5" fill="#FF6500"/><rect x="145.5" y="41.5" width="15.0" height="7.5" fill="#FF6500"/><rect x="85.5" y="49.0" width="60.0" height="7.5" fill="#7965AC"/><rect x="85.5" y="56.5" width="60.0" height="7.5" fill="#7965AC"/><rect x="93.0" y="64.0" width="15.0" height="7.5" fill="#7965AC"/><rect x="123.0" y="64.0" width="15.0" height="7.5" fill="#7965AC"/><rect x="93.0" y="71.5" width="15.0" height="7.5" fill="#7965AC"/><rect x="123.0" y="71.5" width="15.0" height="7.5" fill="#7965AC"/><rect x="93.0" y="79.0" width="15.0" height="7.5" fill="#7965AC"/><rect x="123.0" y="79.0" width="15.0" height="7.5" fill="#7965AC"/><rect x="93.0" y="86.5" width="15.0" height="7.5" fill="#7965AC"/><rect x="123.0" y="86.5" width="15.0" height="7.5" fill="#7965AC"/><rect x="93.0" y="94.0" width="15.0" height="7.5" fill="#7965AC"/><rect x="123.0" y="94.0" width="15.0" height="7.5" fill="#7965AC"/><rect x="78.0" y="101.5" width="15.0" height="7.5" fill="#7965AC"/><rect x="138.0" y="101.5" width="15.0" height="7.5" fill="#7965AC"/><rect x="78.0" y="109.0" width="15.0" height="7.5" fill="#7965AC"/><rect x="100.5" y="109.0" width="15.0" height="7.5" fill="#FF6500"/><rect x="138.0" y="109.0" width="15.0" height="7.5" fill="#7965AC"/><rect x="63.0" y="116.5" width="15.0" height="7.5" fill="#7965AC"/><rect x="100.5" y="116.5" width="15.0" height="7.5" fill="#FF6500"/><rect x="153.0" y="116.5" width="15.0" height="7.5" fill="#7965AC"/><rect x="63.0" y="124.0" width="15.0" height="7.5" fill="#7965AC"/><rect x="115.5" y="124.0" width="15.0" height="7.5" fill="#FF6500"/><rect x="153.0" y="124.0" width="15.0" height="7.5" fill="#7965AC"/><rect x="48.0" y="131.5" width="15.0" height="7.5" fill="#7965AC"/><rect x="115.5" y="131.5" width="15.0" height="7.5" fill="#FF6500"/><rect x="168.0" y="131.5" width="15.0" height="7.5" fill="#7965AC"/><rect x="48.0" y="139.0" width="15.0" height="7.5" fill="#7965AC"/><rect x="168.0" y="139.0" width="15.0" height="7.5" fill="#7965AC"/><rect x="48.0" y="146.5" width="135.0" height="7.5" fill="#7965AC"/><rect x="48.0" y="154.0" width="135.0" height="7.5" fill="#7965AC"/><rect x="63.0" y="161.5" width="105.0" height="7.5" fill="#7965AC"/><rect x="63.0" y="169.0" width="105.0" height="7.5" fill="#7965AC"/>
+<text x="210" y="52" font-size="20" fill="#FFC940" xml:space="preserve"> ___  ___   ___  __  __  ___ </text><text x="210" y="74" font-size="20" fill="#FFC940" xml:space="preserve">/ __||   \ / _ \|  \/  ||   \ </text><text x="210" y="96" font-size="20" fill="#FFC940" xml:space="preserve">\__ \| |) | (_) | |\/| || |) |</text><text x="210" y="118" font-size="20" fill="#FFC940" xml:space="preserve">|___/|___/ \__\_\_|  |_||___/ </text>
+<text x="210" y="154" font-size="18" fill="#ffe9b8">Ahmad Musaddiq Mohammad</text>
+<clipPath id="tA"><rect class="ca" x="232" y="166" height="26" width="276"/></clipPath>
+<clipPath id="tB"><rect class="cb" x="232" y="166" height="26" width="348"/></clipPath>
+<text x="210" y="184" font-size="17" fill="#FFC940">&gt;</text>
+<text class="ta" x="232" y="184" font-size="17" fill="#FFB000" clip-path="url(#tA)">information risk management</text>
+<text x="232" y="184" font-size="17" fill="#FFB000" clip-path="url(#tB)">independent vulnerability research</text>
+<g class="mv"><rect class="cur" x="583" y="170" width="10" height="18" fill="#FFB000"/></g>
+
+<rect width="900" height="214" rx="10" fill="url(#scan)"/>
+<rect width="900" height="214" rx="10" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="899" height="213" rx="10" fill="none" stroke="#5a4000"/>
+</svg>
